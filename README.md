@@ -1,15 +1,15 @@
-# Neon-Synthwave-Wallpaper
+# Neon Synthwave Background
 
-Wallpaper animato in stile synthwave fatto con HTML, CSS e JavaScript.
-Ha una griglia che si muove, stelle cadenti e si muove col mouse.
+Synthwave-style animated backgrounds created using HTML, CSS, and JavaScript.
+Features a moving grid and shooting stars; it also reacts to mouse movement.
 
-## Come usarlo come sfondo
+## How to use it as a background
 
-### Immagine normale
-1. Apri index.html
-2. Premi F11
-3. Fai uno screenshot e mettilo come sfondo
+### Static image
+1. Open `index.html`
+2. Press F11
+3. Take a screenshot and set it as your background
 
-### Animato
-- Su Windows puoi usare Lively Wallpaper e scegliere il file HTML.
-- Su Mac ci sono app tipo Plash.
+### Animated
+- On Windows, you can use Lively Wallpaper and select the HTML file.
+- On Mac, you can use apps like Plash.
