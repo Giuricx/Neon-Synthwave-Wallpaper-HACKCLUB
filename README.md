@@ -2,6 +2,8 @@
 
 Animated synthwave-style desktop wallpaper built with HTML Canvas. It features a moving neon grid, a sliced cyberpunk sun, twinkling stars, shooting stars, and subtle mouse interaction that shifts the horizon and perspective.
 
+![Neon Synthwave Wallpaper](https://github.com/Giuricx/Neon-Synthwave-Wallpaper-HACKCLUB/blob/main/Screenshot%202026-12-06%20180527.png)
+
 ## Demo
 - Live: https://giuricx.github.io/Neon-Synthwave-Wallpaper-HACKCLUB/
 
