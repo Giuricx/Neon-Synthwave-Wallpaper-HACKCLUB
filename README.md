@@ -30,6 +30,6 @@ The perspective grid is the most important part: horizontal lines get closer tog
 - HTML
 - CSS
 - JavaScript
-- 
+
 ## AI use
 Used AI only to translate this README from Italian to English and to reorder/format the code so it looks cleaner visually.
